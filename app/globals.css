@@ -1,24 +1,39 @@
 @import "tailwindcss";
 
 :root {
-  /* Brand Colors */
-  --color-primary: #a855f7; /* purple-500 */
-  --color-secondary: #ec4899; /* pink-500 */
-  --color-accent: #8b5cf6; /* violet-500 */
+  /* Brand Colors - Professional Tech Palette */
+  --color-primary: #3b82f6; /* Modern blue */
+  --color-primary-light: #60a5fa; /* Light blue */
+  --color-primary-dark: #2563eb; /* Dark blue */
+  --color-secondary: #06b6d4; /* Cyan accent */
+  --color-accent: #8b5cf6; /* Purple accent */
+  --color-success: #10b981; /* Green for recording status */
+  --color-warning: #f59e0b; /* Amber for warnings */
+  --color-danger: #ef4444; /* Red for stop/delete */
   
-  /* Background Colors */
-  --color-bg-primary: #020617; /* slate-950 */
-  --color-bg-secondary: #0f172a; /* slate-900 */
-  --color-bg-tertiary: #1e293b; /* slate-800 */
+  /* Background Colors - Deep Professional Grays */
+  --color-bg-primary: #0a0e1a; /* Deep navy-black */
+  --color-bg-secondary: #111827; /* Gray-900 */
+  --color-bg-tertiary: #1f2937; /* Gray-800 */
+  --color-bg-elevated: #374151; /* Gray-700 for cards */
   
   /* Text Colors */
-  --color-text-primary: #ffffff;
-  --color-text-secondary: #94a3b8; /* slate-400 */
-  --color-text-muted: #64748b; /* slate-500 */
+  --color-text-primary: #f9fafb; /* Almost white */
+  --color-text-secondary: #d1d5db; /* Gray-300 */
+  --color-text-muted: #9ca3af; /* Gray-400 */
+  --color-text-disabled: #6b7280; /* Gray-500 */
   
   /* Border Colors */
-  --color-border: rgba(255, 255, 255, 0.1);
-  --color-border-hover: rgba(168, 85, 247, 0.5);
+  --color-border: rgba(75, 85, 99, 0.3); /* Subtle gray border */
+  --color-border-light: rgba(156, 163, 175, 0.2);
+  --color-border-hover: rgba(59, 130, 246, 0.5); /* Blue on hover */
+  --color-border-focus: rgba(59, 130, 246, 0.8);
+  
+  /* Shadow Colors */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+  --shadow-glow: 0 0 20px rgba(59, 130, 246, 0.3);
 }
 
 * {

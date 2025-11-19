@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ScreenRec - Professional Screen Recording Platform",
+  title: "Rexo - Professional Screen Recording Platform",
   description: "Record your screen like never before. Professional screen recording made simple with powerful tools designed for creators.",
 };
 
